@@ -149,8 +149,8 @@
 
 ```bash
 ./vla_lab/eval_smolvla.sh \
-    --policy-path <최종 모델>/pretrained_model \
-    --output ~/vla_lab_runs/eval_<팀명> --n-action-steps 100
+    --policy-path ~/vla_lab_runs/rby1_smolvla_chunk100/pretrained_model \
+    --output ~/vla_lab_runs/eval_final_chunk100 --n-action-steps 100
 ```
 
 ## 그림

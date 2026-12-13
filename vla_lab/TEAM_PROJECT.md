@@ -41,10 +41,16 @@
 
 ## 최종 모델 평가 명령
 
+가중치(최종 모델의 `pretrained_model` 폴더만): https://huggingface.co/blackhuchu/rby1-smolvla-chunk100
+
 ```bash
+# 1) 가중치 내려받기
+hf download blackhuchu/rby1-smolvla-chunk100 --local-dir ~/vla_lab_runs/rby1_smolvla_chunk100
+
+# 2) 평가
 ./vla_lab/eval_smolvla.sh \
-    --policy-path <최종 모델>/pretrained_model \
-    --output ~/vla_lab_runs/eval_<팀명> --n-action-steps 100
+    --policy-path ~/vla_lab_runs/rby1_smolvla_chunk100/pretrained_model \
+    --output ~/vla_lab_runs/eval_final_chunk100 --n-action-steps 100
 ```
 
 - `--n-action-steps 100`은 체크포인트 설정과 같다. 명시적으로 적었다.
