@@ -1,0 +1,5 @@
+# 최종 모델 평가 명령 (lightwheel_rby1_transfer/ 에서, conda activate lerobot-arena 후)
+# 최종 모델: SmolVLA, chunk_size = n_action_steps = 100 (vla_lab/TEAM_PROJECT.md)
+./vla_lab/eval_smolvla.sh \
+    --policy-path <최종 모델>/pretrained_model \
+    --output ~/vla_lab_runs/eval_<팀명> --n-action-steps 100

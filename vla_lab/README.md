@@ -14,6 +14,9 @@
 | `scripts/vram_monitor.py`, `check_env.sh` | VRAM 측정, 버전 확인 |
 | `reports/` | 환경, 데이터 요약, 평가 결과, 실패 분석, 평가 결정성 |
 | `PLAN.md` | 작업 계획과 결과 요약 |
+| `TEAM_PROJECT.md` | 팀 프로젝트: 청크 길이·크롭 실험, 재현 순서, 최종 모델 평가 명령 |
+| `train_smolvla_chunk100.sh`, `train_smolvla_chunk.sh`, `train_smolvla_crop*.sh`, `scripts/task_crop.py`, `scripts/train_smolvla_crop.py` | 팀 프로젝트 학습 변형 (청크 100·300, 정면 크롭) |
+| `analysis/` | 팀 프로젝트 분석: 크롭 영역 생성, 결과 그림·통계(`analysis/report/`) |
 | `lecture_kit/` | 강의자료 제작용 브리핑(`LECTURE_BRIEF.md`/`.html`)과 차트·장면 모음·GIF (`make_assets.py`로 재생성) |
 
 조교 baseline: 시범 500개(오라클 성공률 98.2%, 로봇 자기충돌 켠 asset) → SmolVLA 25,000 step → 286/500 성공, 10개 task 평균 57.2%.

@@ -1,5 +1,7 @@
 # Lightwheel RB-Y1 Transfer
 
+> **팀 프로젝트 제출본:** 연구 내용, 바꾼 코드, 재현 순서(데이터 → 학습 → 평가)는 [vla_lab/TEAM_PROJECT.md](vla_lab/TEAM_PROJECT.md)에 있습니다. 최종 모델 평가 명령은 [EVAL_COMMAND.txt](EVAL_COMMAND.txt)에 있습니다.
+
 Lightwheel의 **Lightwheel-Tasks-X7S에서 선정한 LIBERO task 10개를 RB-Y1 로봇용 Isaac Sim 환경으로 구성**한 프로젝트입니다. T1\~T10 장면 실행, 양팔 키보드 조작, 원본 기준의 자동 성공 판정, LeRobot 형식의 시연 데이터 수집을 지원합니다.
 
 - RB-Y1 모델: `rby1_ready_reach_table.usd`
