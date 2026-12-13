@@ -54,7 +54,7 @@ hf download blackhuchu/rby1-smolvla-chunk100 --local-dir ~/vla_lab_runs/rby1_smo
 ```
 
 - `--n-action-steps 100`은 체크포인트 설정과 같다. 명시적으로 적었다.
-- 새로 clone한 폴더에서 이 명령으로 10개 태스크를 모두 실행해 확인했다 (2026-12-04, 태스크당 1회).
+- 새로 clone한 폴더에서 이 명령으로 10개 태스크를 모두 실행해 확인했다 (2026-12-04, 태스크당 1회). Hugging Face에서 내려받은 가중치로도 같은 명령을 실행해 확인했다 (2026-12-13, 태스크당 1회, 파일 해시 일치).
 - 평가 VRAM 최대는 5.4 GB다 (nvidia-smi, 5,518 MiB).
 - 같은 명령은 저장소 루트의 [EVAL_COMMAND.txt](../EVAL_COMMAND.txt)에도 있다.
 
